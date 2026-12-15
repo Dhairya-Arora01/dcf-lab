@@ -1,0 +1,48 @@
+{
+  "_comment": "Tilaknagar Industries base-case DCF. Rs crore; per-share in Rs. Base revenue = annualised H1 FY27 run-rate including Imperial Blue (Q1 1,046 + Q2 1,035 => ~4,150). EBIT excludes acquisition-brand amortisation (~Rs 33 cr/qtr, non-cash; brand cost sits in invested capital). Tax path assumes the Imperial Blue brand/trademark is depreciable for tax at 25% WDV plus carried-forward losses (Screener shows ~0% tax FY24-FY26) -- an assumption to verify in the FY26 annual report. Shares/cash include ~0.6 cr unconverted warrants at Rs 382 (balance Rs 286.5 each, ~Rs 170 cr) -- estimated from the change in equity capital; verify against exchange filings.",
+  "company": "Tilaknagar Industries",
+  "ticker": "NSE: TI",
+  "currency": "INR",
+  "units": "Rs crore",
+  "valuation_date": "2026-12-14",
+  "market_price": 574,
+  "risk_free_rate": 0.0531,
+  "base": {
+    "revenue": 4150,
+    "operating_income": 540,
+    "effective_tax_rate": 0.0,
+    "invested_capital": 5058
+  },
+  "forecast": {
+    "years": 10,
+    "high_growth_years": 5,
+    "revenue_growth_year1": 0.11,
+    "revenue_growth": 0.13,
+    "stable_growth": 0.05,
+    "margin_year1": 0.13,
+    "target_margin": 0.155,
+    "margin_convergence_year": 5,
+    "tax_rate": [0.0, 0.05, 0.12, 0.17, 0.20, 0.22, 0.24, 0.25, 0.2517, 0.2517],
+    "marginal_tax_rate": 0.2517,
+    "sales_to_capital": 3.0,
+    "reinvestment_lag": 1,
+    "nol_carryforward": 0,
+    "cost_of_capital": 0.1078,
+    "stable_cost_of_capital": 0.1025,
+    "stable_roc": 0.13
+  },
+  "failure": {"probability": 0.0},
+  "bridge": {
+    "cash": 298,
+    "non_operating_assets": 40,
+    "debt": 2208,
+    "minority_interest": 0,
+    "other_claims": 0,
+    "options_value": 0,
+    "shares_outstanding": 25.4
+  },
+  "sensitivity": {
+    "revenue_growth": [0.07, 0.10, 0.13, 0.16, 0.19],
+    "target_margin": [0.13, 0.145, 0.155, 0.17, 0.185]
+  }
+}

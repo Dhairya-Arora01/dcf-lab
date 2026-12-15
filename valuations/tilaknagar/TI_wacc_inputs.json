@@ -1,0 +1,13 @@
+{
+  "company": "Tilaknagar Industries (INR, Dec 2026)",
+  "_notes": "rf = India 10Y G-sec 7.18% (Nov 2026) minus India default spread 1.87% (Damodaran Jan 2026). ERP = India total ERP 7.08% (Damodaran Jan 2026). Unlevered beta 0.75: US alcoholic beverages 0.63 (cash-corrected, Jan 2026), raised for emerging-market small-cap, state-regulated liquor. Cost of debt set to observed ~10.5% pre-tax (Q2 FY27 interest ~12.5% annualised on gross debt; CRISIL upgraded to A, Nov 2026, so refinancing should be cheaper).",
+  "risk_free_rate": 0.0531,
+  "equity_risk_premium": 0.0708,
+  "marginal_tax_rate": 0.2517,
+  "market_value_equity": 14229,
+  "debt": 2208,
+  "unlevered_beta": 0.75,
+  "rating": "CRISIL A (observed borrowing cost)",
+  "default_spread": 0.0332,
+  "country_default_spread": 0.0187
+}

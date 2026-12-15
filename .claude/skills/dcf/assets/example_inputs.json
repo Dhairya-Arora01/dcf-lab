@@ -1,0 +1,63 @@
+{
+  "_comment": "Approximate re-creation of the book's Kraft Heinz (KHC) example, July 2023 (Little Book of Valuation, ch. 3). Units: $ millions except per-share. Cash is set so that cash minus option value matches the book's equity bridge; the book does not itemise these separately. invested_capital is optional (book debt + book equity - cash, plus capitalized R&D/leases); when given, the report shows ROIC each year as a sanity check.",
+  "company": "Kraft Heinz",
+  "ticker": "KHC",
+  "currency": "USD",
+  "units": "millions",
+  "valuation_date": "2023-07",
+  "market_price": 36.0,
+  "risk_free_rate": 0.038,
+  "base": {
+    "revenue": 26485,
+    "operating_income": 3634,
+    "effective_tax_rate": 0.202,
+    "invested_capital": null
+  },
+  "forecast": {
+    "years": 10,
+    "high_growth_years": 5,
+    "revenue_growth": 0.02,
+    "stable_growth": 0.01,
+    "margin_year1": 0.1372,
+    "target_margin": 0.15,
+    "margin_convergence_year": 5,
+    "effective_tax_rate": 0.202,
+    "marginal_tax_rate": 0.25,
+    "sales_to_capital": 1.49,
+    "reinvestment_lag": 1,
+    "nol_carryforward": 0,
+    "cost_of_capital": 0.0756,
+    "stable_cost_of_capital": 0.075,
+    "stable_roc": 0.1
+  },
+  "failure": {
+    "probability": 0.0,
+    "proceeds_pct_of_value": 0.5
+  },
+  "bridge": {
+    "cash": 2314,
+    "non_operating_assets": 0,
+    "debt": 19476,
+    "minority_interest": 0,
+    "other_claims": 0,
+    "options_value": 0,
+    "shares_outstanding": 1235
+  },
+  "sensitivity": {
+    "revenue_growth": [
+      0.0,
+      0.02,
+      0.04,
+      0.06,
+      0.08,
+      0.1
+    ],
+    "target_margin": [
+      0.12,
+      0.14,
+      0.16,
+      0.18,
+      0.2
+    ]
+  }
+}
